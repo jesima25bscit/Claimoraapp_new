@@ -4,6 +4,21 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [0c38bd7] - 2026-12-30 13:30:31 IST
+
+- **Progression**: `13ec28c` --> `0c38bd7`
+- **Old Commit Hash**: `13ec28c`
+- **New Commit Hash**: `0c38bd7`
+- **Timestamp (IST)**: `2026-12-30 13:30:31 IST`
+- **Commit Message**: `feat(claimora): create Flutter app structure, content layer and tests`
+
+### Progression Summary
+Added pubspec.yaml, analysis_options.yaml and a layered lib/ structure with theme, models, repository, state, widgets and screens.
+Implemented the Material 3 light/dark shell with Home, Learn, Rights and Guide navigation, offline JSON loading and local progress persistence.
+Added unit and widget tests for content parsing, checklist state and glossary search.
+
+---
+
 ## [6fc6183] - 2026-12-30 13:23:14 IST
 
 - **Progression**: `fe09ea0` --> `6fc6183`

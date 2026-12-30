@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [a4492ce] - 2026-12-30 12:51:33 IST
+
+- **Progression**: `d7835ad` --> `a4492ce`
+- **Old Commit Hash**: `d7835ad`
+- **New Commit Hash**: `a4492ce`
+- **Timestamp (IST)**: `2026-12-30 12:51:33 IST`
+- **Commit Message**: `chore(template): add clean Claimora project template`
+
+### Progression Summary
+Initialized the Claimora Git repository on top of the remote's initial commit with the Flutter project template.
+Added the four top-level folders, root opencode.json, build prompt and two-commit changelog workflow.
+Removed the keylogger tooling and all keystroke-log reporting from the skill, instructions, prompt and changelog.
+Kept .gitignore focused on build output, local logs and machine-specific Android config.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`

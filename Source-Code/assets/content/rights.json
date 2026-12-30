@@ -1,0 +1,89 @@
+{
+  "disclaimer": "General awareness only, not legal advice. Specific rights and duties depend on jurisdiction, sector and the organisation's own policies.",
+  "items": [
+    {
+      "id": "right-to-be-heard",
+      "kind": "right",
+      "category": "Process",
+      "title": "To be heard",
+      "body": "You can explain what happened in your own words and provide relevant information before a decision is made."
+    },
+    {
+      "id": "right-to-information",
+      "kind": "right",
+      "category": "Process",
+      "title": "To know the procedure",
+      "body": "You can ask which policy applies, where to submit, what information is needed, and how long a response should take."
+    },
+    {
+      "id": "right-to-acknowledgement",
+      "kind": "right",
+      "category": "Process",
+      "title": "To an acknowledgement and record",
+      "body": "You can expect confirmation that your complaint was received, a reference where used, and a copy of your submission and the outcome."
+    },
+    {
+      "id": "right-to-impartiality",
+      "kind": "right",
+      "category": "Fairness",
+      "title": "To an impartial review",
+      "body": "The person reviewing your complaint should not have a conflict of interest and should consider the facts without bias."
+    },
+    {
+      "id": "right-to-privacy",
+      "kind": "right",
+      "category": "Fairness",
+      "title": "To reasonable privacy",
+      "body": "Your personal information should be handled according to applicable privacy rules and shared only with people who need it to handle the matter."
+    },
+    {
+      "id": "right-to-escalate",
+      "kind": "right",
+      "category": "Review",
+      "title": "To escalate or appeal",
+      "body": "When a complaint is unresolved or the process was unfair, you can usually ask for review by a higher level or an external body within the allowed timeframe."
+    },
+    {
+      "id": "duty-accurate-facts",
+      "kind": "responsibility",
+      "category": "Preparation",
+      "title": "Give an accurate account",
+      "body": "Describe events truthfully, distinguish facts from assumptions, and correct any mistakes you notice after submitting."
+    },
+    {
+      "id": "duty-relevant-evidence",
+      "kind": "responsibility",
+      "category": "Preparation",
+      "title": "Provide relevant information",
+      "body": "Share documents and details that support your account, and avoid submitting material you do not have the right to share or that is irrelevant."
+    },
+    {
+      "id": "duty-follow-procedure",
+      "kind": "responsibility",
+      "category": "Process",
+      "title": "Use the stated channel and deadlines",
+      "body": "Submit through the designated route, meet stated time limits where possible, and explain promptly if you need more time."
+    },
+    {
+      "id": "duty-respect-confidentiality",
+      "kind": "responsibility",
+      "category": "Fairness",
+      "title": "Respect privacy and safety",
+      "body": "Avoid publishing private details about others or misrepresenting the complaint publicly while it is being reviewed."
+    },
+    {
+      "id": "duty-respond-to-requests",
+      "kind": "responsibility",
+      "category": "Process",
+      "title": "Respond to clarification requests",
+      "body": "Reply to reasonable requests for missing details so the review is not delayed, and keep your contact information current."
+    },
+    {
+      "id": "duty-keep-records",
+      "kind": "responsibility",
+      "category": "Preparation",
+      "title": "Keep your own records",
+      "body": "Retain copies of submissions, receipts, responses and dates so you can follow up accurately and make informed decisions."
+    }
+  ]
+}

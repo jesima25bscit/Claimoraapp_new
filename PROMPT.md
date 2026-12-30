@@ -8,10 +8,10 @@
 ```text
 Build a mobile application with Flutter.
 
-App name: <YOUR APP NAME>
-Statement: <1-2 lines: what the app does, and who it is for>
-Outcome: <1-2 lines: what "done" looks like when you open the app>
-Template: <TEMPLATE REPO URL, or the folder path on this machine>
+App name: Claimora
+Statement: People may not know where to begin when they need to learn about complaint preparation. Claimora provides a structured awareness resource with important definitions, rights, responsibilities, and guidance.
+Outcome: Users can identify complaint preparation in one place, make informed selections, and retain a record of their decisions or learning.
+Template: https://github.com/jesima25bscit/Claimoraapp_new.git
 Working folder: Source-Code (the Flutter project lives and runs from here)
 
 STANDING RULES - apply to every step below:

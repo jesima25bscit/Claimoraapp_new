@@ -1,0 +1,102 @@
+{
+  "disclaimer": "General awareness only, not legal advice. Check the rules and deadlines that apply to your situation before submitting.",
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "title": "Define the issue",
+      "summary": "Clarify what happened, when, where, and who was involved before choosing a route.",
+      "actions": [
+        "Write a short, factual timeline of events.",
+        "Identify the specific problem and the impact it had.",
+        "Note any policy, agreement or standard that may apply."
+      ],
+      "tips": ["Separate facts from interpretations.", "Note any deadlines that may apply."],
+      "checklistItems": [
+        { "id": "s1-c1", "label": "I have written a short factual timeline" },
+        { "id": "s1-c2", "label": "I have identified the main issue and its impact" }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "title": "Gather evidence and records",
+      "summary": "Collect the materials that support your account and organise them clearly.",
+      "actions": [
+        "Collect messages, receipts, records, photographs and relevant policies.",
+        "Label each item with its date and source.",
+        "List possible witnesses and what they can confirm."
+      ],
+      "tips": ["Keep originals intact and work with copies.", "Only share information you are allowed to share."],
+      "checklistItems": [
+        { "id": "s2-c1", "label": "I have collected supporting documents" },
+        { "id": "s2-c2", "label": "I have labelled and dated my evidence" }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "title": "Choose the right channel",
+      "summary": "Find the correct recipient and format for your complaint.",
+      "actions": [
+        "Check the organisation's complaint policy for the named contact or form.",
+        "Confirm whether informal resolution or a formal complaint comes first.",
+        "Note the expected acknowledgement and response times."
+      ],
+      "tips": ["Using the stated channel reduces delays.", "Check whether an external body is available later."],
+      "checklistItems": [
+        { "id": "s3-c1", "label": "I know where and how to submit" },
+        { "id": "s3-c2", "label": "I have noted the expected response timeframe" }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "title": "Draft your complaint",
+      "summary": "Structure your submission so it is clear, factual and actionable.",
+      "actions": [
+        "State your name, contact details and the date.",
+        "Describe the facts in chronological order and attach labelled evidence.",
+        "State the specific remedy or outcome you are requesting."
+      ],
+      "tips": ["Keep the tone calm and precise.", "Read it once for accuracy before sending."],
+      "checklistItems": [
+        { "id": "s4-c1", "label": "My complaint includes dates, facts and the impact" },
+        { "id": "s4-c2", "label": "I have stated the outcome I am requesting" },
+        { "id": "s4-c3", "label": "I have reviewed the draft for accuracy" }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "title": "Submit and keep proof",
+      "summary": "Send the complaint through the chosen channel and record confirmation.",
+      "actions": [
+        "Submit the complaint and all attachments.",
+        "Save the confirmation, receipt, reference number and date.",
+        "Store a copy of exactly what you sent."
+      ],
+      "tips": ["Written submission makes follow-up easier.", "Keep a dated log of all contact."],
+      "checklistItems": [
+        { "id": "s5-c1", "label": "I have submitted my complaint" },
+        { "id": "s5-c2", "label": "I have saved proof of submission and a copy" }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "title": "Follow up and decide next steps",
+      "summary": "Track the response, evaluate the outcome, and escalate if needed.",
+      "actions": [
+        "Follow up in writing if no response arrives by the stated deadline.",
+        "Record the outcome and the reasons given.",
+        "Check appeal or escalation options if the matter remains unresolved."
+      ],
+      "tips": ["Reference your complaint number in every follow-up.", "Note any further deadlines before escalating."],
+      "checklistItems": [
+        { "id": "s6-c1", "label": "I have recorded the response and outcome" },
+        { "id": "s6-c2", "label": "I have considered whether to escalate or accept the resolution" }
+      ]
+    }
+  ]
+}

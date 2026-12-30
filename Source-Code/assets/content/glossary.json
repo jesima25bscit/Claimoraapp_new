@@ -1,0 +1,125 @@
+{
+  "disclaimer": "General awareness only, not legal advice. Exact definitions, deadlines and procedures vary by country, organisation and complaint type.",
+  "entries": [
+    {
+      "id": "complaint",
+      "term": "Complaint",
+      "shortDefinition": "A clear statement that something went wrong and a request for it to be addressed.",
+      "details": "A complaint explains what happened, when and where it happened, who was involved, what impact it had, and what outcome you are asking for. Keeping it factual and specific makes it easier for the recipient to review.",
+      "category": "Basics",
+      "relatedIds": ["grievance", "statement-of-facts", "remedy"]
+    },
+    {
+      "id": "grievance",
+      "term": "Grievance",
+      "shortDefinition": "A concern or problem raised through a formal or internal process.",
+      "details": "Grievances are often used in workplaces, schools and organisations. The process usually has defined steps, time limits and named contacts, so check the applicable policy before submitting.",
+      "category": "Basics",
+      "relatedIds": ["complaint", "escalation"]
+    },
+    {
+      "id": "complainant",
+      "term": "Complainant",
+      "shortDefinition": "The person or group raising the complaint.",
+      "details": "As the complainant you provide the account of what happened, supply available evidence, and respond to requests for clarification. You may be able to ask someone to represent or support you.",
+      "category": "People",
+      "relatedIds": ["respondent", "evidence"]
+    },
+    {
+      "id": "respondent",
+      "term": "Respondent",
+      "shortDefinition": "The person, team or organisation the complaint is about.",
+      "details": "The respondent is given an opportunity to answer the allegations. A fair process lets both sides present relevant information before a decision is made.",
+      "category": "People",
+      "relatedIds": ["complainant", "fair-process"]
+    },
+    {
+      "id": "statement-of-facts",
+      "term": "Statement of Facts",
+      "shortDefinition": "A chronological, factual account of what happened.",
+      "details": "Write dates, times, locations, names and exact actions in order. Separate what you directly observed from what you were told, and avoid assumptions or conclusions so the facts remain easy to verify.",
+      "category": "Preparation",
+      "relatedIds": ["evidence", "documentation"]
+    },
+    {
+      "id": "evidence",
+      "term": "Evidence",
+      "shortDefinition": "Materials that support your account of events.",
+      "details": "Examples include messages, emails, receipts, photographs, records, policies and witness details. Keep originals, make copies, note where each item came from, and only share information you are allowed to share.",
+      "category": "Preparation",
+      "relatedIds": ["documentation", "statement-of-facts"]
+    },
+    {
+      "id": "documentation",
+      "term": "Documentation",
+      "shortDefinition": "Organised records of events, submissions and responses.",
+      "details": "Keep a dated log of every conversation, submission and reply, including reference numbers and the name of the person you spoke with. This record helps you track progress and follow up consistently.",
+      "category": "Preparation",
+      "relatedIds": ["evidence", "submission"]
+    },
+    {
+      "id": "submission",
+      "term": "Submission",
+      "shortDefinition": "The formal act of sending your complaint to the right recipient.",
+      "details": "Use the channel named in the relevant policy or procedure, include your contact details and desired outcome, and keep proof that it was sent (receipt, confirmation email or reference number).",
+      "category": "Process",
+      "relatedIds": ["acknowledgement", "documentation"]
+    },
+    {
+      "id": "acknowledgement",
+      "term": "Acknowledgement",
+      "shortDefinition": "Confirmation that your complaint was received.",
+      "details": "An acknowledgement usually includes a reference number, the expected response timeframe and a contact point. If you receive nothing within the stated period, follow up in writing.",
+      "category": "Process",
+      "relatedIds": ["submission", "follow-up"]
+    },
+    {
+      "id": "remedy",
+      "term": "Remedy",
+      "shortDefinition": "The outcome or correction you are requesting.",
+      "details": "State clearly what would resolve the issue: an apology, correction of a record, refund, replacement, policy change or another specific action. Be realistic and explain why the remedy fits the harm caused.",
+      "category": "Process",
+      "relatedIds": ["complaint", "resolution"]
+    },
+    {
+      "id": "escalation",
+      "term": "Escalation",
+      "shortDefinition": "Taking an unresolved complaint to a higher or external level.",
+      "details": "Escalate when internal steps have been completed or the deadline has passed without a fair response. Check the policy for the correct next body and any time limits that apply.",
+      "category": "Process",
+      "relatedIds": ["grievance", "follow-up"]
+    },
+    {
+      "id": "mediation",
+      "term": "Mediation",
+      "shortDefinition": "A structured conversation helped by a neutral third party.",
+      "details": "A mediator helps both sides communicate and explore options, but usually does not impose a binding decision. Participation is typically voluntary and confidentiality rules may apply.",
+      "category": "Process",
+      "relatedIds": ["resolution", "fair-process"]
+    },
+    {
+      "id": "fair-process",
+      "term": "Fair Process",
+      "shortDefinition": "A procedure that is transparent, impartial and gives both sides a voice.",
+      "details": "Fair process includes clear rules, reasonable notice, a chance to present evidence, impartial decision-makers, a written outcome and a way to challenge it.",
+      "category": "Rights",
+      "relatedIds": ["respondent", "escalation"]
+    },
+    {
+      "id": "follow-up",
+      "term": "Follow-up",
+      "shortDefinition": "Checking progress and responding to requests after submission.",
+      "details": "Track the stated response deadline, send polite written reminders referencing your complaint number, and keep copies of all replies. Note any changes in your contact details or circumstances.",
+      "category": "Process",
+      "relatedIds": ["acknowledgement", "escalation"]
+    },
+    {
+      "id": "resolution",
+      "term": "Resolution",
+      "shortDefinition": "The agreed or decided outcome of a complaint.",
+      "details": "A resolution may be an agreement, a decision by the organisation, or a signpost to another body. Record what was decided, why, and what happens next, including any appeal options.",
+      "category": "Process",
+      "relatedIds": ["remedy", "mediation"]
+    }
+  ]
+}

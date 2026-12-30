@@ -4,6 +4,21 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [6fc6183] - 2026-12-30 13:23:14 IST
+
+- **Progression**: `fe09ea0` --> `6fc6183`
+- **Old Commit Hash**: `fe09ea0`
+- **New Commit Hash**: `6fc6183`
+- **Timestamp (IST)**: `2026-12-30 13:23:14 IST`
+- **Commit Message**: `docs(claimora): prepare template and offline awareness content`
+
+### Progression Summary
+Added IMPLEMENTATION_PLAN.md with Claimora's goal, screens, data model, milestones M1-M6 and verification plan.
+Filled in PROMPT.md for Claimora and rewrote README.md with the project identity, structure and development commands.
+Added bundled offline awareness content under Source-Code/assets/content/: 15 glossary terms, 12 rights and responsibilities, and 6 guide steps.
+
+---
+
 ## [a4492ce] - 2026-12-30 12:51:33 IST
 
 - **Progression**: `d7835ad` --> `a4492ce`
